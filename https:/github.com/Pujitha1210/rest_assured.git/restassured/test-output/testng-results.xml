@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-10T10:17:36 UTC" name="Default suite" finished-at="2026-02-10T10:17:37 UTC" duration-ms="1100">
+    <groups>
+    </groups>
+    <test started-at="2026-02-10T10:17:36 UTC" name="Default test" finished-at="2026-02-10T10:17:37 UTC" duration-ms="1100">
+      <class name="restassured_sample.RestAssured_api_sample">
+        <test-method signature="validateUserApiResponse(int)[pri:0, instance:restassured_sample.RestAssured_api_sample@33fe57a9]" started-at="2026-02-10T10:17:36 UTC" name="validateUserApiResponse" data-provider="userIds" finished-at="2026-02-10T10:17:37 UTC" duration-ms="998" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateUserApiResponse -->
+        <test-method signature="validateUserApiResponse(int)[pri:0, instance:restassured_sample.RestAssured_api_sample@33fe57a9]" started-at="2026-02-10T10:17:37 UTC" name="validateUserApiResponse" data-provider="userIds" finished-at="2026-02-10T10:17:37 UTC" duration-ms="35" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateUserApiResponse -->
+        <test-method signature="validateUserApiResponse(int)[pri:0, instance:restassured_sample.RestAssured_api_sample@33fe57a9]" started-at="2026-02-10T10:17:37 UTC" name="validateUserApiResponse" data-provider="userIds" finished-at="2026-02-10T10:17:37 UTC" duration-ms="37" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateUserApiResponse -->
+      </class> <!-- restassured_sample.RestAssured_api_sample -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
